@@ -1,0 +1,36 @@
+{
+    "proyecto": "AgroVision AI",
+    "modelo": "MobileNetV2",
+    "criterio_seleccion": "F1-score macro",
+    "accuracy_test": 0.9847561120986938,
+    "f1_macro": 0.9773599703245185,
+    "resolucion": [
+        224,
+        224
+    ],
+    "canales": 3,
+    "clases": {
+        "0": "Tizon temprano",
+        "1": "Tizon tardio",
+        "2": "Hoja saludable"
+    },
+    "normalizacion": "Incluida en el modelo",
+    "total_imagenes": 2152,
+    "imagenes_prueba": 328,
+    "hojas_prueba": 82,
+    "umbral_confianza": 0.8,
+    "version": "1.0.0",
+    "arquitectura": "MobileNetV2",
+    "capa_gradcam": "out_relu",
+    "dataset": "PlantVillage",
+    "accuracy_cnn": 0.966463,
+    "accuracy_mobilenet": 0.984756,
+    "f1_macro_cnn": 0.9595,
+    "f1_macro_mobilenet": 0.97736,
+    "entrada_pixeles": [
+        0,
+        255
+    ],
+    "tensorflow_version": "2.21.0",
+    "normalizacion_interna": true
+}

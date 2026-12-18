@@ -1,0 +1,4 @@
+clase,train,validation,test
+Potato___Early_blight,700,148,152
+Potato___Late_blight,700,148,152
+Potato___healthy,104,24,24

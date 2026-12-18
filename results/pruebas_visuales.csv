@@ -1,0 +1,13 @@
+Clase real,Prediccion,Confianza (%),Correcto
+Tizon temprano,Tizon temprano,99.78829026222229,True
+Tizon temprano,Tizon temprano,94.10078525543213,True
+Tizon temprano,Tizon temprano,99.4657039642334,True
+Tizon temprano,Tizon temprano,98.11051487922668,True
+Tizon tardio,Tizon tardio,99.84620809555054,True
+Tizon tardio,Tizon tardio,99.49387311935425,True
+Tizon tardio,Tizon tardio,99.71498847007751,True
+Tizon tardio,Tizon tardio,68.01012754440308,True
+Hoja saludable,Hoja saludable,94.91317868232727,True
+Hoja saludable,Hoja saludable,95.1285183429718,True
+Hoja saludable,Hoja saludable,98.88504147529602,True
+Hoja saludable,Hoja saludable,87.11537718772888,True

@@ -1,0 +1,3 @@
+Modelo,Parametros totales,Epocas ejecutadas,Mejor epoca,Accuracy entrenamiento (%),Accuracy validacion (%),Loss validacion,Tiempo (segundos)
+CNN personalizada,110147,19,12,91.8882966041565,91.25000238418579,0.21335312724113464,86.76074934005737
+MobileNetV2,2422339,9,2,95.41223645210266,94.68749761581421,0.12204597145318985,52.49025559425354
